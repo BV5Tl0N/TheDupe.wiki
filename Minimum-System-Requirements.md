@@ -4,7 +4,14 @@ This sensor is tested to work using the default configuration on  specifications
 * 128 MB RAM
 * 50 GB Disk Space
 * .NET Core Runtime 5.0
-* Microsoft 64 Bit OS: Windows 10, Server 2016
-* Linux 64 Bit OS: Ubuntu 20.04
+* Microsoft 64 Bit OS: 
+  * Windows 10
+  * Server 2012, 2016, 2019
+* Linux 64 Bit OS: 
+  * Ubuntu 20.04 LTS, 21.04
+  * CentOS 8, Stream
+  * Suse Leap, Tumbleweed
+  * Fedora 34
+  * Oracle 8
 
 [<< Home](https://github.com/BV5Tl0N/TheDupe/wiki)
