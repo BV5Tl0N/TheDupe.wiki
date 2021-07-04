@@ -1,9 +1,9 @@
-### Minimum Requirements
+### System Requirements
 This sensor is tested to work using the default configuration on  specifications and operating systems listed below. You may need to use higher specifications if you need to monitor more ports and if your honeypot is expected to receive high volumes of traffic (like if it's placed on DMZ). If your system is not listed below, you may try, but the sensor may or may not work as intended. 
-* 1 Ghz CPU
-* 128 MB RAM
-* 50 GB Disk Space
-* .NET Core Runtime 5.0
+* At least 1 Ghz CPU
+* At least 128 MB RAM
+* At least 10 GB Disk Space
+* At least .NET Core Runtime 5.0.6
 * Microsoft 64 Bit OS: 
   * Windows 10
   * Server 2012, 2016, 2019
