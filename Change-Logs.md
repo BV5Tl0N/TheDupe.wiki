@@ -2,6 +2,7 @@
 * Easy install
 * Log rotation
 * Automate service installation
+* Compatibility with other OSes
 
 **Alpha 0.2.1**
 * Manual service installation for Windows and Linux
