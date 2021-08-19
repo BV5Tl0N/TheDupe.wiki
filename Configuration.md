@@ -47,7 +47,7 @@
     inet **192.168.254.119**/24 brd 192.168.254.255 scope global dynamic enp0s3
 
 #### Home Call Configuration
-These configs are inactive and will be used future releases.
+These configs are inactive and will be used future in releases.
 * **check_update** indicates whether the program would check for updated packages online.
 * **update_interval** identifies the amount of time in minutes, on when the program will check for updates. 
 * **send_intel** indicates whether the program will anonymously send public IPs detected by The Dupe for threat intelligence.
